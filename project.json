@@ -1,0 +1,17 @@
+{
+  "number": 546,
+  "name": "product-feedback-auditor",
+  "title": "Product Feedback Auditor",
+  "niche": "feedback voting and theme extraction",
+  "target_user": "product teams",
+  "primary_skill": "TypeScript product UX",
+  "secondary_skills": "Auditor, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "check inputs against rules and produce remediation actions for feedback voting and theme extraction.",
+  "input_data": "structured input records",
+  "expected_output": "audit report with failed rules",
+  "uniqueness": "Domain product-feedback addresses feedback voting and theme extraction; workflow auditor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 55,
+  "workflow_index": 6
+}
